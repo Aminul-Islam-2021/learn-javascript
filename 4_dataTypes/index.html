@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>JavaScript Data Types</title>
+    <!-- Google Fonts (Enhanced) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+   
+</head>
+
+<body>
+    <h2>Data Types in JavaScript</h2>
+    <p>JavaScript has 7 primitive data types:</p>
+    <ul>
+        <li>String</li>
+        <li>Number</li>
+        <li>Boolean</li>
+        <li>Undefined</li>
+        <li>Null</li>
+        <li>Symbol</li>
+        <li>BigInt</li>
+    </ul>
+    <p>
+        In addition to these primitive types, JavaScript also has a non-primitive
+        data type called Object, which can store collections of data and more
+        complex entities.
+    </p>
+
+    <pre>
+    // String
+    let color = "Yellow";
+    let lastName = "Johnson";
+    
+    // Number
+    let length = 16;
+    let weight = 7.5;
+    
+    // BigInt
+    let x = 1234567890123456789012345n;
+    let y = BigInt(1234567890123456789012345)
+    
+    // Boolean
+    let x = true;
+    let y = false;
+    // Object
+    const person = {firstName:"John", lastName:"Doe"};
+    
+    // Array object
+    const cars = ["Saab", "Volvo", "BMW"];
+    
+    // Date object
+    const date = new Date("2022-03-25");
+    
+    // Undefined
+    let x;
+    let y;
+    
+    // Null
+    let x = null;
+let y = null;
+
+// Symbol
+const x = Symbol();
+const y = Symbol();
+
+
+
+The typeof Operator
+You can use the JavaScript typeof operator to find the type of a JavaScript variable.
+
+The typeof operator returns the type of a variable or an expression:
+
+Example
+typeof "" // Returns "string"
+typeof "John" // Returns "string"
+typeof "John Doe" // Returns "string"
+
+
+
+
+
+</pre>
+<script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operators</title>
+</head>
+
+<body>
+  <h2>Operators</h2>
+  <h2>There are different types of operators in JavaScript</h2>
+
+  <ul>
+    <li>Arithmetic Operators</li>
+    <li>Assignment Operators</li>
+    <li>Comparison Operators</li>
+    <li>Logical Operators</li>
+    <li>Bitwise Operators</li>
+    <li>String Operators</li>
+    <li>Conditional (Ternary) Operator</li>
+    <li>Comma Operator</li>
+  </ul>
+
+  <h2>Arithmetic Operators</h2>
+  <p>
+    Arithmetic operators are used to perform mathematical operations on
+    numbers.
+  </p>
+
+  <table>
+    <tr>
+      <th>Operator</th>
+      <th>Description</th>
+      <th>Example</th>
+    </tr>
+    <tr>
+      <td>+</td>
+      <td>Addition</td>
+      <td>5 + 3 = 8</td>
+    </tr>
+    <tr>
+      <td>-</td>
+      <td>Subtraction</td>
+      <td>5 - 3 = 2</td>
+    </tr>
+    <tr>
+      <td>*</td>
+      <td>Multiplication</td>
+      <td>5 * 3 = 15</td>
+    </tr>
+    <tr>
+      <td>/</td>
+      <td>Division</td>
+      <td>5 / 3 ≈ 1.67</td>
+    </tr>
+    <tr>
+      <td>%</td>
+      <td>Modulus (Remainder)</td>
+      <td>5 % 3 = 2</td>
+    </tr>
+    <tr>
+      <td>++</td>
+      <td>Increment</td>
+      <td>let x = 5; x++; // x is now 6</td>
+    </tr>
+    <tr>
+      <td>--</td>
+      <td>Decrement</td>
+      <td>let x = 5; x--; // x is now 4</td>
+    </tr>
+  </table>
+  <h2>JavaScript String Addition</h2>
+  <p>The + operator can also be used to concatenate (join) strings.</p>
+  <pre>
+  Example
+  let text1 = "John";
+  let text2 = "Doe";
+  let text3 = text1 + " " + text2;
+
+  result:
+  John Doe
+  </pre>
+  <h3>
+    The += assignment operator can also be used to add (concatenate) strings:
+  </h3>
+
+  <pre>
+
+  Example
+  let text1 = "What a very ";
+  text1 += "nice day";
+  The result of text1 will be:
+  
+
+  result:
+  What a very nice day
+</pre>
+
+  <p>
+    When used on strings, the + operator is called the concatenation operator.
+  </p>
+
+  <h3>Adding Strings and Numbers</h3>
+
+  <p>
+    Adding two numbers, will return the sum as a number like 5 + 5 = 10.
+    Adding a number and a string, will return the sum as a concatenated string
+    like 5 + "5" = "55".
+  </p>
+  <pre>
+Example
+let x = 5 + 5;
+let y = "5" + 5;
+let z = "Hello" + 5;
+The result of x, y, and z will be:
+
+10
+55
+Hello5
+</pre>
+
+  <h3>If you add a number and a string, the result will be a string!</h3>
+  <p>Assignment operators assign values to JavaScript variables.</p>
+  <p>The Addition Assignment Operator (+=) adds a value to a variable.</p>
+
+  <h2>JavaScript Assignment Operators</h2>
+  <pre>
+  Assignment
+  let x = 10;
+  x += 5; // x is now 15
+  result: 15
+
+  x -= 3; // x is now 7
+  result: 7
+</pre>
+
+  <table>
+    <tr>
+      <th>Operator</th>
+      <th>Example</th>
+      <th>Same As</th>
+    </tr>
+    <tr>
+      <td>=</td>
+      <td>x = y</td>
+      <td>x = y</td>
+    </tr>
+    <tr>
+      <td>+=</td>
+      <td>x+=y</td>
+      <td>x=x+y</td>
+    </tr>
+    <tr>
+      <td>-=</td>
+      <td>x-=y</td>
+      <td>x=x-y</td>
+    </tr>
+    <tr>
+      <td>*=</td>
+      <td>x*=y</td>
+      <td>x=x*y</td>
+    </tr>
+    <tr>
+      <td>/=</td>
+      <td>x/=y</td>
+      <td>x=x/y</td>
+    </tr>
+    <tr>
+      <td>%=</td>
+      <td>x%=y</td>
+      <td>x=x%y</td>
+    </tr>
+    <tr>
+      <td>**=</td>
+      <td>x**=y</td>
+      <td>x=x**y</td>
+    </tr>
+    <tr>
+      <td>>=</td>
+      <td>x>>=y</td>
+      <td>x=x>>y</td>
+    </tr>
+    <tr>
+      <td>
+        <=< /td>
+      <td>x<<=y< /td>
+      <td>x=x<<y< /td>
+    </tr>
+    <tr>
+      <td>&=</td>
+      <td>x&=y</td>
+      <td>x=x&y</td>
+    </tr>
+    <tr>
+      <td>^=</td>
+      <td>x^=y</td>
+      <td>x=x^y</td>
+    </tr>
+    <tr>
+      <td>|=</td>
+      <td>x|=y</td>
+      <td>x=x|y</td>
+    </tr>
+    <tr>
+      <td>??=</td>
+      <td>x??=y</td>
+      <td>x=x??y</td>
+    </tr>
+    <tr>
+      <td>&&=</td>
+      <td>x&&=y</td>
+      <td>x=x&&y</td>
+    </tr>
+    <tr>
+      <td>||=</td>
+      <td>x||=y</td>
+      <td>x=x||y</td>
+    </tr>
+
+  </table>
+  <script src="./script.js"></script>
+</body>
+
+</html>
